@@ -10,7 +10,7 @@ To obtain the appropriate image for your architecture, simply pull `ghcr.io/mart
 This image supports the following architectures:
 
 | Architecture | Available |
-| :----: | :----: |
-| x86-64 | ✅ |
-| arm64 | ❌ |
-| armhf | ❌ |
+| :----------: | :-------: |
+|    x86-64    |    ✅     |
+|    arm64     |    ❌     |
+|    armhf     |    ❌     |

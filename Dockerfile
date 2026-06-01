@@ -23,6 +23,7 @@ RUN \
     libvips \
     make \
     mariadb-libs \
+    mise \
     nodejs-lts \
     npm \
     openssh \
@@ -30,6 +31,7 @@ RUN \
     pacman-contrib \
     perl-image-exiftool \
     php \
+    pixi \
     pnpm \
     postgresql-libs \
     prettier \
@@ -39,7 +41,6 @@ RUN \
     qemu-base \
     rust \
     ruff \
-    rye \
     shellcheck \
     shfmt \
     sqlite \
